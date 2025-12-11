@@ -90,8 +90,11 @@ export default function Gallery() {
                     src={video.src}
                     controls
                     autoPlay
+                    playsInline
+                    preload="metadata"
                     className="w-full h-full object-cover"
                     onEnded={() => setPlayingId(null)}
+                    style={{ WebkitPlaysinline: true } as React.CSSProperties}
                   />
                 ) : (
                   <>
@@ -101,6 +104,8 @@ export default function Gallery() {
                       muted
                       loop
                       playsInline
+                      preload="metadata"
+                      style={{ WebkitPlaysinline: true } as React.CSSProperties}
                     />
                     <div
                       className={`absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/50 to-transparent transition-opacity duration-300 ${

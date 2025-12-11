@@ -10,6 +10,19 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Mert Hayvancılık - Kars'tan Türkiye'nin Her Yerine Güvenilir Büyükbaş Hayvancılık",
   description: "Mert Hayvancılık güvencesiyle, Ziraat Bankası kredisine uygun, veteriner kontrollü hayvan alım satımı. Kars'tan 81 ile güvenli nakliye.",
+  viewport: {
+    width: "device-width",
+    initialScale: 1,
+    maximumScale: 5,
+    userScalable: true,
+  },
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+  },
+  other: {
+    "format-detection": "telephone=no",
+  },
 };
 
 export default function RootLayout({
